@@ -86,8 +86,8 @@ Read the full story in [`docs/04-nigeria-case-study.md`](docs/04-nigeria-case-st
 
 ## Author & contact
 
-Author: _Dosumu Ololade_
-Contact: _dosumuololade.u@gmail.com
+- Author: _Dosumu Ololade_
+- Contact: _dosumuololade.u@gmail.com_
 
 ## License
 _© DUO. All Rights Reserved_
